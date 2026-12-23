@@ -1,1 +1,4 @@
- 
+year = float(input())
+month = float(input())
+day = float(input())
+print(f'{year}년 {month}월 {day}일 김두한은 오렌지병으로 쓰러졌다')
